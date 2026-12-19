@@ -23,11 +23,6 @@ RMF FM;https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48;https://i.postimg.cc/9FVk
 RMF Maxx;https://rs202-krk.rmfstream.pl/RMFMAXXX48;
 RMF Top 30 Disco Polo;https://rs9-krk2-cyfronet.rmfstream.pl/TOP5RNB;
 Radio Zet;https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx;
-PR Jedynka;http://mp3.polskieradio.pl:8900/;https://static.mytuner.mobi/media/radios-150px/258/polskie-radio-program-i-pr1-jedynka.44d36729.png
-PR Dwójka;http://mp3.polskieradio.pl:8902/;https://static.mytuner.mobi/media/radios-150px/259/polskie-radio-program-ii-pr2-dwojka.f001dc78.png
-PR Trójka;http://mp3.polskieradio.pl:8904/;https://static.mytuner.mobi/media/radios-150px/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png
-PR Czwórka;http://stream3.polskieradio.pl:8906/;https://static.mytuner.mobi/media/radios-150px/261/polskie-radio-czworka.a7062b22.png
-Radio 357;https://stream.rcs.revma.com/ye5kghkgcm0uv;
 VOX FM;https://ic1.smcdn.pl/3990-1.aac;
 VOX FM Disco 90;https://ic1.smcdn.pl/6170-1.aac;
 Radio Pogoda;https://radiostream.pl/tuba140-1.aac;
@@ -42,8 +37,6 @@ Radio Mbox Gold Hits;https://s3.slotex.pl:7276/stream;
 Radio Mbox Disco Polo;https://s3.slotex.pl:7222/stream;
 ESKA;https://waw.ic.smcdn.pl/2330-1.mp3;https://example.com/logos/eska.png;
 RMF FM;https://rs102-krk.rmfstream.pl/rmf_fm;https://i.postimg.cc/9FVktSTL/rmf-fm-cc5c0df7.png;
-PR Jedynka;http://stream3.polskieradio.pl:8900/;
-PR Dwójka;http://stream3.polskieradio.pl:8902/;
 Radio 357;https://stream.radio357.pl/;
 Radio Pogoda;http://radiostream.pl/tuba38-1.mp3;
 Złote Przeboje;http://radiostream.pl/tuba9-1.mp3;
@@ -61,12 +54,11 @@ RMF Szanty;https://rs102-krk.rmfstream.pl/rmf_szanty;
 Radio Bercik Slask;https://www.radiobercik.eu/bercik.pls;
 Radio 7;https://radio7.pl/listen.m3u;
 RMF BALLADY;https://rs102-krk.rmfstream.pl/rmf_nostalgia;
-PR Jedynka;https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8;
-PR Dwójka;https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8;
-PR Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8;
-PR Czwórka;https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8;
-PR Jedynka;https://polskieradio.pl;
-PR Trójka;http://polskieradio.pl;
+PR Jedynka;https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/258/polskie-radio-program-i-pr1-jedynka.44d36729.png
+PR Dwójka;https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/259/polskie-radio-program-ii-pr2-dwojka.f001dc78.png
+PR Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png
+PR Czwórka;https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8;;https://static.mytuner.mobi/media/radios-150px/261/polskie-radio-czworka.a7062b22.png
+Radio 357;https://stream.rcs.revma.com/ye5kghkgcm0uv;https://static.mytuner.mobi/media/radios-150px/188/radio-357.6648c6a0.jpg
 Playlist=Lata '80
 CMR 70s, 80s, 90s;http://cmr-hosting.com:8030/;
 Platinium Maxi 80;https://www.radioking.com/play/platinium-80/698833;
@@ -158,7 +150,7 @@ Christmas FM Non-stop!;https://xmas-node1.zip.wf/live.aac;https://zip.wf/chfm.jp
 80s80s Radio;http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o240n2o%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;
 Power POP;https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8;https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817;
 LOS40 Classic;https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3;https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png;
-Playlist=Moje
+Playlist=Moje stacje
 InterStacja - Oldies;https://radio.castpol.pl:8170/;
 InterStacja - Disco Polo;https://radio.castpol.pl:8150/;
 InterStacja;https://radio.castpol.pl:8140/;
