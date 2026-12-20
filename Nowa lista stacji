@@ -1,11 +1,11 @@
 Playlist=Italo Disco
-Radio Italo4you;http://s0.radiohost.pl:8018/stream;https://static.mytuner.mobi/media/radios-150px/710/radio-italo4you.017fc8b5.png
+Radio Italo4you;http://s0.radiohost.pl:8018/stream;https://static.mytuner.mobi/media/radios-150px/710/radio-italo4you.017fc8b5.png;
 Italo Disco Net;https://cast2.asurahosting.com/proxy/alen/stream;
 CMR Italo Disco;https://cmr-hosting.com/8050/stream;
 Radio Italo Disco;https://broadcast.miami/proxy/italodisco?mp=/;
 RMI Italo Disco Classic;https://phoebe.streamerr.co:4935/stream;
 RDMix Italo Disco 80s;https://cast1.torontocast.com:2130/stream;https://static.wixstatic.com/media/f361b3_12e18c80af1f44a283eb3115b0ddd750~mv2.jpg;
-Radio Megatron Mix;https://maxradio.azuracast.com.es:8040/MEGATRONMIX.mp3;https://static.mytuner.mobi/media/radios-150px/308/megatron-mix-fm.0785aeba.jpg
+Radio Megatron Mix;https://maxradio.azuracast.com.es:8040/MEGATRONMIX.mp3;https://static.mytuner.mobi/media/radios-150px/308/megatron-mix-fm.0785aeba.jpg;
 Radio Italo Power;https://stream.deevaradio.net:10443/italopower;
 Fantasy Italo Radio;https://italo.live-streams.nl/fantasy;https://italo.nu/fantasy-logo.png;
 80s80s Italo Disco;https://regiocast.streamabc.net/regc-80s80sitalohits4327678-mp3-192-4934150;
@@ -54,11 +54,11 @@ RMF Szanty;https://rs102-krk.rmfstream.pl/rmf_szanty;
 Radio Bercik Slask;https://www.radiobercik.eu/bercik.pls;
 Radio 7;https://radio7.pl/listen.m3u;
 RMF BALLADY;https://rs102-krk.rmfstream.pl/rmf_nostalgia;
-PR Jedynka;https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/258/polskie-radio-program-i-pr1-jedynka.44d36729.png
-PR Dwójka;https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/259/polskie-radio-program-ii-pr2-dwojka.f001dc78.png
-PR Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png
-PR Czwórka;https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8;;https://static.mytuner.mobi/media/radios-150px/261/polskie-radio-czworka.a7062b22.png
-Radio 357;https://stream.rcs.revma.com/ye5kghkgcm0uv;https://static.mytuner.mobi/media/radios-150px/188/radio-357.6648c6a0.jpg
+PR Jedynka;https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/258/polskie-radio-program-i-pr1-jedynka.44d36729.png;
+PR Dwójka;https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/259/polskie-radio-program-ii-pr2-dwojka.f001dc78.png;
+PR Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png;
+PR Czwórka;https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8;
+Radio 357;https://stream.rcs.revma.com/ye5kghkgcm0uv;https://static.mytuner.mobi/media/radios-150px/188/radio-357.6648c6a0.jpg;
 Playlist=Lata '80
 CMR 70s, 80s, 90s;http://cmr-hosting.com:8030/;
 Platinium Maxi 80;https://www.radioking.com/play/platinium-80/698833;
