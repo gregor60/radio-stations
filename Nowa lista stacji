@@ -22,12 +22,12 @@ ESKA Impreska;https://ic1.smcdn.pl/6030-1.aac;
 RMF FM;https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48;https://i.postimg.cc/9FVktSTL/rmf-fm-cc5c0df7.png;
 RMF Maxx;https://rs202-krk.rmfstream.pl/RMFMAXXX48;
 RMF Top 30 Disco Polo;https://rs9-krk2-cyfronet.rmfstream.pl/TOP5RNB;
-Radio Zet;https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx;
+Radio Zet;https://25233.live.streamtheworld.com/RADIO_ZETAAC.aac?dist=mytuner;https://static.mytuner.mobi/media/tvos_radios/608/radio-zet.8fe59cd4.jpg;
 VOX FM;https://ic1.smcdn.pl/3990-1.aac;
 VOX FM Disco 90;https://ic1.smcdn.pl/6170-1.aac;
 Radio Pogoda;https://radiostream.pl/tuba140-1.aac;
-Radio Dla Ciebie;https://stream4.nadaje.com:14007/plock;
-Złote Przeboje;https://radiostream.pl/tuba8920-1.mp3;
+Radio Dla Ciebie;https://stream2.nadaje.com:11141/rdc;
+Złote Przeboje;https://22353.live.streamtheworld.com/RADIO_ZLOTE_PRZEBOJE.mp3?dist=radiofmonline&ppid=none&gdpr=0&gdpr_consent=none;
 Antyradio;https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx;
 Radio Victoria;http://stream.v4.radiovictoria.pl:8176/;
 Radio FAMA Żyrardów;http://stream4.nadaje.com:13770;
@@ -59,6 +59,12 @@ PR Dwójka;https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8;https://st
 PR Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8;https://static.mytuner.mobi/media/radios-150px/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png;
 PR Czwórka;https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8;
 Radio 357;https://stream.rcs.revma.com/ye5kghkgcm0uv;https://static.mytuner.mobi/media/radios-150px/188/radio-357.6648c6a0.jpg;
+PR Czwórka;http://stream3.polskieradio.pl:8906/;
+Inter Stacja;https://radio.castpol.pl:8140/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
+InterStacja - Disco Polo;https://radio.castpol.pl:8150/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
+InterStacja - Oldies;https://radio.castpol.pl:8170/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
+Radio Zet;https://25233.live.streamtheworld.com/RADIO_ZETAAC.aac?dist=mytuner;https://static.mytuner.mobi/media/radios-150px/608/radio-zet.8fe59cd4.jpg;
+Inter Stacja;https://radio.castpol.pl:8140/;;
 Playlist=Lata '80
 CMR 70s, 80s, 90s;http://cmr-hosting.com:8030/;
 Platinium Maxi 80;https://www.radioking.com/play/platinium-80/698833;
@@ -110,7 +116,6 @@ ON Radio Love;https://0n-love.radionetz.de/0n-love.aac;
 90s90s Lovesongs;http://streams.90s90s.de/love/aac-64/;
 Playlist=Radio-Browser
 Meloradio;http://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5;
-Radio PiK;http://stream.radiopik.pl:9004/;http://www.radiopik.bydgoszcz.pl/assets/favicon/apple-touch-icon.png;
 # RdMix Italo Disco 80s;https://cast1.torontocast.com:2130/stream;https://static.wixstatic.com/media/f361b3_12e18c80af1f44a283eb3115b0ddd750~mv2.jpg;
 80s80s Italo Disco;http://regiocast.streamabc.net/regc-80s80sitalohits4327678-mp3-192-4934150?sABC=654902n3%230%232qqpnss01895rqr0s8oq129o03s183o0%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;
 Nostalgie Italo Disco;https://streaming.nrjaudio.fm/oumvj78fnozc?origine=fluxradios&aw_0_1st.station=Nostalgie-Italo-Disco;https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/640x640/NOSTA_WR_ITALO-DISCO.jpg;
@@ -136,7 +141,6 @@ Nostalgie 80 90;https://streaming.nrjaudio.fm/ou62iyxp336f?origine=fluxradios&aw
 Radio ZET;https://hub.radiostream.pl/stream.pls?radio=8400&type=none&dist=zet&app=none&coding=aac&redirect=true;https://gfx-player.radiozet.pl/design/player_radiozet/images/favicon/apple-touch-icon.png;
 357;https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0;
 Polskie Radio Trójka;https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8;https://static2.mytuner.mobi/media/tvos_radios/260/polskie-radio-program-iii-pr3-trojka.00c2edf5.png;
-Radio Gra Torun;http://31.192.216.7:8000/radio_gra;https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png;
 Radio Slask;https://s1.slotex.pl:7022/stream;http://radioslask.pl/templates/img/rs-icona.jpg;
 Radio GRA Torun;https://rs103-krk.rmfstream.pl/radio_gra;https://gra.fm/media2019/pic/xlogo-t1.png.pagespeed.ic.TViNgadKfU.webp;
 RMF FM;http://195.150.20.9/RMFFM48;http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3;
@@ -151,9 +155,9 @@ Christmas FM Non-stop!;https://xmas-node1.zip.wf/live.aac;https://zip.wf/chfm.jp
 Power POP;https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8;https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817;
 LOS40 Classic;https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3;https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png;
 Playlist=Moje stacje
-InterStacja - Oldies;https://radio.castpol.pl:8170/;
-InterStacja - Disco Polo;https://radio.castpol.pl:8150/;
-InterStacja;https://radio.castpol.pl:8140/;
+InterStacja - Oldies;https://radio.castpol.pl:8170/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
+InterStacja - Disco Polo;https://radio.castpol.pl:8150/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
+InterStacja;https://radio.castpol.pl:8140/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
 Radio Cmp3 Online;https://s.radiocmp3.eu/stream128;
 Radio 90;https://srv0.streamradiowy.eu/radio90;
 Radio HIT Włocławek;https://mpc.my-control-panel.eu/stream/radiohit;
@@ -173,7 +177,12 @@ RMF Muzyka Filmowa;https://rs102-krk.rmfstream.pl/MUZYKAFILMOWAF;
 90s90s Dance;https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?aw_0_1st.playerid=90s90s_web&aw_0_1st.skey=1685012084&aw_0_req.userConsentV2=CPsUnIAPsUnI&cb=876713474&mode=preroll&sABC=646s3r74%231%23qs61oopr65q84618o9s6qn35o88509ro%23ubzrcntr;
 80s80s;https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o26q8r0%230%230n763s533q4n1883s6ss918q55nq5qqs%23ubzrcntr&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;
 90s 90s Sommerhits;https://streams.90s90s.de/90s90s-sommerhits/mp3-192/homepage/?aw_0_1st.playerid=9&aw_0_1st.skey=1708532066&aw_0_req.userConsentV2=CP6VGIAP6VGIAAFADBDEAoEgAAAAAAAAAAYgAAAAAACBoAMAAQQ5EQAYAAghyKgAwABBDkZABgACCHIA.YAAAAAAAAAAA&cb=982611263&context=fHA6LTE%3D;
-90's Hits;https://live-bauerdk.sharp-stream.com/DK_HQ_RP06.aac;
 80s80s Italo Disco;https://streams.80s80s.de/italohits/mp3-192/homepage/?aw_0_1st.skey=1685054288&aw_0_req.userConsentV2=CPsUnIAPsUnIAAFADCDEDFCsAP_AAEPAAAYgI9tV_H__bW9j8f5_aft0eY1P9_jz7uQzDhfNk-4F3L_W_JwX52E7NF36tq4KmR4Eu1LBIQNlHMHUDUmwaokVryHsak2&cb=759748618&mode=preroll;
 Playlist=Moje testowe
-CMR - 70's 80's 90's;https://cmr-hosting.com:7003/;stream/1;https://cmr-hosting.com:7003/;stream/1;https://clubmusic-1.com/wp-content/uploads/2017/12/Logo-za-header-e1515976776641.png
+CMR - 70's 80's 90's;https://cmr-hosting.com:7003/;
+Playlist=Lokalne
+Meloradio Torun;https://ml.cdn.eurozet.pl/mel-trn.mp3;
+Radio Torun;https://ssl-1.radiohost.pl:11512/stream;
+Radio Gra Torun;http://31.192.216.7:8000/radio_gra;https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png;
+Radio PiK;http://stream.radiopik.pl:9004/;http://www.radiopik.bydgoszcz.pl/assets/favicon/apple-touch-icon.png;
+ESKA Torun;https://waw.ic.smcdn.pl/2150-2.aac;https://cdn.onlineradiobox.com/img/l/3/100203.v8.png;
