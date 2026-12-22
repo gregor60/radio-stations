@@ -64,7 +64,7 @@ Inter Stacja;https://radio.castpol.pl:8140/;https://interstacja.pl/wp-content/up
 InterStacja - Disco Polo;https://radio.castpol.pl:8150/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
 InterStacja - Oldies;https://radio.castpol.pl:8170/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
 Radio Zet;https://25233.live.streamtheworld.com/RADIO_ZETAAC.aac?dist=mytuner;https://static.mytuner.mobi/media/radios-150px/608/radio-zet.8fe59cd4.jpg;
-Inter Stacja;https://radio.castpol.pl:8140/;;
+Inter Stacja;https://radio.castpol.pl:8140/;
 Playlist=Lata '80
 CMR 70s, 80s, 90s;http://cmr-hosting.com:8030/;
 Platinium Maxi 80;https://www.radioking.com/play/platinium-80/698833;
@@ -154,6 +154,7 @@ Christmas FM Non-stop!;https://xmas-node1.zip.wf/live.aac;https://zip.wf/chfm.jp
 80s80s Radio;http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o240n2o%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;
 Power POP;https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8;https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817;
 LOS40 Classic;https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3;https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png;
+Radio Bahary;https://s1.slotex.pl/shoutcast/7838/stream;
 Playlist=Moje stacje
 InterStacja - Oldies;https://radio.castpol.pl:8170/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
 InterStacja - Disco Polo;https://radio.castpol.pl:8150/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
