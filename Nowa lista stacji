@@ -11,6 +11,8 @@ Fantasy Italo Radio;https://italo.live-streams.nl/fantasy;https://italo.nu/fanta
 80s80s Italo Disco;https://regiocast.streamabc.net/regc-80s80sitalohits4327678-mp3-192-4934150;
 Mirage Italo Dance;http://s0.radiohost.pl:9569/;
 Mirage Space;https://ssl-1.radiohost.pl:9563/stream?ver=987766;
+Radio4U;https://ssl-1.radiohost.pl:10000/stream;
+RADIO 4 FOR YOU;https://s1.slotex.pl/shoutcast/7030/stream?nocache=1797966500;
 Playlist=Polskie stacje
 ESKA;https://ic1.smcdn.pl/2380-1.aac;https://example.com/logos/eska.png;
 ESKA 2;https://ic1.smcdn.pl/1380-1.aac;
@@ -67,9 +69,6 @@ Radio Zet;https://25233.live.streamtheworld.com/RADIO_ZETAAC.aac?dist=mytuner;ht
 Inter Stacja;https://radio.castpol.pl:8140/;
 Playlist=Lata '80
 CMR 70s, 80s, 90s;http://cmr-hosting.com:8030/;
-Platinium Maxi 80;https://www.radioking.com/play/platinium-80/698833;
-Classics Radio 80's Hits;https://vriezenet.nl:11050/80mp3;
-Futura.FM 80s Today;https://futura.fm/stream.ogg?ts=1699656027.325;
 80s80s Digital;https://streams.80s80s.de/web/aac-64;
 80s80s In The Mix;https://regiocast.streamabc.net/regc-80s80smix8012507-aacplus-64-3407713;
 80s80s Lovesongs;https://streams.80s80s.de/love/mp3-192/streams;
@@ -106,7 +105,7 @@ Playlist=Christmas
 Christmas Vinyl HD;https://icecast.walmradio.com:8443/christmas;
 80s80s Christmas;https://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017;
 ON Radio Christmas;https://0n-christmas.radionetz.de/0n-christmas.aac;
-Christmas Songs Radio;https://christmassongsradio.com/cheetah.streemlion.pls;
+Christmas Songs Radio;https://das-edge92-sa24-lon02.cdnstream.com/2547_128.mp3?listeningSessionId=NFFNNFpNRUtDNzdKNEtKNk1JQjJXS1hDREFfZGFzLWVkZ2U5Mi1zYTI0LWxvbjAyLmNkbnN0cmVhbS5jb206ODE4Ng..&playerid=esPlaye;
 Playlist=Lovesongs
 ON Radio Love;https://0n-love.radionetz.de/0n-love.aac;
 80s80s Lovesongs;https://streams.80s80s.de/love/mp3-192/streams;
@@ -123,8 +122,6 @@ Radio TOP80 - gra PiloNet [top80.pl Italo Disco];https://top80.pl:8000/listen.mp
 Italo Sound Radio;http://stream.italosound.com:8000/italosound;https://italosound.com/logo-cover.png;
 R.SA Italo Disco;https://rsa.streamabc.net/regc-rsasachsenitalo3107586-mp3-128-5550303?;https://static2.mytuner.mobi/media/tvos_radios/444/r-sa-italo-disco-hits.a7112e74.jpg;
 Radio Eska Warszawa;https://waw.ic.smcdn.pl/2380-1.mp3;https://upload.wikimedia.org/wikipedia/commons/2/2c/Eska_1049_2.png;
-Radio Eska Warszawa;https://waw.ic.smcdn.pl/2380-1.mp3;https://upload.wikimedia.org/wikipedia/commons/2/2c/Eska_1049_2.png;
-Nostalgie Italo Disco;https://streaming.nrjaudio.fm/oumvj78fnozc?aw_0_1st.station=nostalgie-italo-disco&origine=mytuner;https://players.nrjaudio.fm/live-metadata/player/img/player-files/nosta/logos/640x640/NOSTA_WR_ITALO-DISCO.jpg;
 Radio PiK;http://stream1.radiopik.pl:9004;http://www.radiopik.bydgoszcz.pl/assets/favicon/apple-touch-icon.png;
 RMF PRL;http://195.150.20.8/PRL;http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png;
 Radio PRL;http://distorzi.radioca.st:8144/stream;
@@ -155,6 +152,7 @@ Christmas FM Non-stop!;https://xmas-node1.zip.wf/live.aac;https://zip.wf/chfm.jp
 Power POP;https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8;https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817;
 LOS40 Classic;https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3;https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png;
 Radio Bahary;https://s1.slotex.pl/shoutcast/7838/stream;
+Radio Bahary;https://s1.slotex.pl:7838/stream/1/?n=c0ff2e3edf9476747f56;https://radio111.pl/assets/img/pl/favicon.svg;
 Playlist=Moje stacje
 InterStacja - Oldies;https://radio.castpol.pl:8170/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
 InterStacja - Disco Polo;https://radio.castpol.pl:8150/;https://interstacja.pl/wp-content/uploads/2024/02/cropped-znakx-192x192.png;
@@ -187,3 +185,5 @@ Radio Torun;https://ssl-1.radiohost.pl:11512/stream;
 Radio Gra Torun;http://31.192.216.7:8000/radio_gra;https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png;
 Radio PiK;http://stream.radiopik.pl:9004/;http://www.radiopik.bydgoszcz.pl/assets/favicon/apple-touch-icon.png;
 ESKA Torun;https://waw.ic.smcdn.pl/2150-2.aac;https://cdn.onlineradiobox.com/img/l/3/100203.v8.png;
+Playlist=Moje
+Radio4YOU;https://s1.slotex.pl/shoutcast/7030/stream?nocache=1797966500;
